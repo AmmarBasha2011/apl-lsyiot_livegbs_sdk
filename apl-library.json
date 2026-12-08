@@ -1,0 +1,20 @@
+{
+  "name": "lsyiot_livegbs_sdk",
+  "package": "lsyiot-livegbs-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة lsyiot_livegbs_sdk — مكتبة lsyiot_livegbs_sdk للغة APL للغة APL",
+  "description": "مكتبة lsyiot_livegbs_sdk للغة APL. كلمات عربية للغة APL تلف حزمة lsyiot_livegbs_sdk.",
+  "entry": "lsyiot_livegbs_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lsyiot-livegbs-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lsyiot_livegbs_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lsyiot_livegbs_sdk"
+}
