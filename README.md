@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة lsyiot_livegbs_sdk للغة APL
 
 مكتبة lsyiot_livegbs_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lsyiot_livegbs_sdk`.
